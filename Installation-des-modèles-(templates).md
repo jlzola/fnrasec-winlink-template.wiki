@@ -1,6 +1,6 @@
 # Installation des templates Winlink
 
-Cette page explique comment installer les modèles de messages (templates) pour Winlink Express, soit manuellement en téléchargeant la dernière version depuis GitHub, soit automatiquement via le programme d'installation.
+Cette page explique comment installer les modèles de messages (templates) de la FNRASEC pour Winlink Express, soit manuellement en téléchargeant la dernière version depuis GitHub, soit automatiquement via le programme d'installation.
 
 ## 0. Prérequis
 - Winlink Express déjà installé.
