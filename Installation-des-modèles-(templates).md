@@ -43,7 +43,7 @@ Cette page explique comment installer les modèles de messages (templates) de la
 ### Étapes
 
 1. **Exécuter le programme d'installation**
-   - Double-cliquez sur `fnrasec-winlink-template-install.exe.
+   - Double-cliquez sur `fnrasec-winlink-template-install.exe`.
    - Suivez les instructions à l'écran.
 
 2. **Choisir les options d'installation des templates**
