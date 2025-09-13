@@ -32,7 +32,7 @@ Ce guide détaille la procédure d'installation et de configuration manuelle de 
 3. Testez la connexion en envoyant un message de test à une station RMS.
 
 ### 4. Installation des modèles de messages
-- voir [Installation des modèles (template)](https://github.com/jlzola/fnrasec-winlink-template/wiki/Installation-template).
+- voir [Installation des modèles (template)](Installation-des-mod%C3%A8les-(templates)).
 
 ## Ressources
 
