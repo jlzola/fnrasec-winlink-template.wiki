@@ -21,7 +21,7 @@ Ces dépôts fournissent :
 | Page | Description |
 |------|-------------|
 | [Installation de Winlink et Vara](Installation-de-Winlink-et-VARA) | Guide pas à pas pour installer Winlink et VARA. |
-| [Installation des template FNRASEC](Installation-des-mod%C3%A8les-(templates)) | Installation manuelle ou automatique des modèles WInlink de la FNRASEC. |
+| [Installation des templates FNRASEC](Installation-des-mod%C3%A8les-(templates)) | Installation manuelle ou automatique des modèles WInlink de la FNRASEC. |
 
 ## Ressources utiles
 
