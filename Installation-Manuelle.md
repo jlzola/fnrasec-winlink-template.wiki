@@ -37,16 +37,6 @@ Ce guide détaille la procédure d'installation et de configuration manuelle de 
 2. Copiez les fichiers `.html et .txt` dans le dossier `C:\RMS Express\Global Folders\Templates`.
 3. Redémarrez Winlink Express pour charger les nouveaux modèles.
 
-### 5. Test et validation
-
-1. Envoyez un message de test à une station RMS proche.
-2. Vérifiez la réception et l'envoi des emails via radio.
-
-## Dépannage
-
-- **Problème de connexion radio** : Vérifiez le câble et le port COM.
-- **Problème de modèle** : Assurez-vous que les fichiers `.xml` sont dans le bon dossier.
-
 ## Ressources
 
 - [Documentation officielle Winlink](https://winlink.org/WinlinkExpressForms)
