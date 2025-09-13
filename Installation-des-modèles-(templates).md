@@ -23,7 +23,7 @@ Cette page explique comment installer les modèles de messages (templates) de la
 3. **Copier les templates**
    - Copiez tous les fichiers `.html` et `.txt` extraits.
    - Collez-les dans le dossier `C:\RMS Express\Global Folders\Templates\FNRASEC\`.
-     _Il est conseillé de créer un sous dossier avec la version des templates. Exemple : `C:\RMS Express\Global Folders\Templates\FNRASEC\25.9.6`_
+     _Il est conseillé de créer un sous dossier avec la version des templates. Exemple : `C:\RMS Express\Global Folders\Templates\FNRASEC\25.9.6\`_
 
 4. **Redémarrer Winlink Express**
    - Fermez et relancez Winlink Express pour que les nouveaux modèles soient pris en compte.
