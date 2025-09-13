@@ -34,9 +34,10 @@ Cette page explique comment installer les modèles de messages (templates) de la
    - Vérifiez que les nouveaux modèles apparaissent dans la liste.
 
 
-## 2. Installation automatique des templates via fnrasec-winlink-template-install
+## 2. Installation automatique des templates via fnrasec-winlink-template-install.exe
 
 ### Prérequis
+- Votre système est sous Windows (x64)
 - Winlink Express déjà installé.
 - Le programme [fnrasec-winlink-template-install.exe](https://github.com/jlzola/fnrasec-winlink-template-install/releases/latest) téléchargé et extrait.
 
@@ -62,6 +63,7 @@ Cette page explique comment installer les modèles de messages (templates) de la
 
 ## Dépannage
 
+- **fnrasec-winlink-template-install.exe ne fonctionne pas sur votre ordinateur** : Procéder à une installation manuelle des templates.
 - **Modèles non visibles** : Vérifiez que les fichiers `.html` et `.txt` sont bien dans `C:\RMS Express\Global Folders\Templates\FNRASEC\` (ou un sous dossier.
 - **Erreur de téléchargement** : Assurez-vous d'avoir une connexion internet stable et les droits d'écriture sur le dossier d'installation.
 
