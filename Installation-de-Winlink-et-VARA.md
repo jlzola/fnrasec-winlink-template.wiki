@@ -32,10 +32,7 @@ Ce guide détaille la procédure d'installation et de configuration manuelle de 
 3. Testez la connexion en envoyant un message de test à une station RMS.
 
 ### 4. Installation des modèles de messages
-
-1. Téléchargez les modèles depuis le dépôt [fnrasec-winlink-template](https://github.com/jlzola/fnrasec-winlink-template/releases).
-2. Copiez les fichiers `.html et .txt` dans le dossier `C:\RMS Express\Global Folders\Templates`.
-3. Redémarrez Winlink Express pour charger les nouveaux modèles.
+- voir [Installation des modèles (template)](https://github.com/jlzola/fnrasec-winlink-template/wiki/Installation-template).
 
 ## Ressources
 
