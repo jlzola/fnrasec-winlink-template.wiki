@@ -14,10 +14,11 @@ Cette page explique comment installer les modèles de messages (templates) de la
 
 1. **Télécharger la dernière version des templates**
    - Rendez-vous sur la page de la derniere version des templates [releases du dépôt fnrasec-winlink-template](https://github.com/jlzola/fnrasec-winlink-template/releases/latest).
-   - Téléchargez le fichier `templates.zip` 
+   - Téléchargez le fichier `templates-XX.Y.Z.zip` 
+     _Où XX.Y.Z est le numéro de la version. Exemple `templates-25.9.6.zip`.
 
 2. **Extraire les fichiers**
-   - Décompressez le fichier `templates.zip` téléchargé dans un dossier temporaire.
+   - Décompressez le fichier `templates-XX.Y.Z.zip` téléchargé dans un dossier temporaire.
 
 3. **Copier les templates**
    - Copiez tous les fichiers `.html` et `.txt` extraits.
